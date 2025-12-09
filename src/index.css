@@ -1,0 +1,9 @@
+/* index.css */
+
+/* Tailwind v4 형식 - 단일 import 문 사용 */
+@import "tailwindcss";
+
+/* :root, a, body, h1, button 등에 대한 모든 사용자 정의 스타일은
+Tailwind 클래스를 사용하여 index.jsx 내부에서 처리해야 합니다.
+(기존 코드가 이미 그렇게 하고 있습니다.)
+*/
